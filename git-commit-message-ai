@@ -1,0 +1,7 @@
+#!/bin/bash
+CURRENT_DIR=$(pwd)
+docker run --rm \
+  -v "$CURRENT_DIR:/app" \
+  --workdir /app \
+  --add-host "host.docker.internal:host-gateway" \
+  commit-message-py-app
